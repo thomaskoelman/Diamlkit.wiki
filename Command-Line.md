@@ -7,6 +7,7 @@ After `pip install -e .` the `diamlkit` command is available (also `python -m di
 | `diamlkit validate FILE [--for-export] [--strict]` | Check an annotation. Exit status 1 on errors, or on warnings too with `--strict`. |
 | `diamlkit show FILE` | Print a readable listing. |
 | `diamlkit stats FILE` | Counts by dimension, function, sender, status and modality, plus open acts. |
+| `diamlkit evaluate GOLD SYSTEM [--align iou\|id] [--min-iou X] [--tolerance MS]` | Score a system annotation against a gold one. See [Evaluation](Evaluation). |
 | `diamlkit convert SRC DST` | Convert between `.json`, `.xml`/`.diaml` and `.eaf`. |
 | `diamlkit csv FILE OUT.csv [--components]` | Flat export for spreadsheets. `--components` writes one row per component. |
 | `diamlkit taxonomy [--dimension D] [--search TEXT]` | List communicative functions. |

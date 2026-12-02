@@ -10,6 +10,7 @@ diamlkit is at version 0.0.1. Please be aware of the following.
 - **Interactive session** is line based. Undo does not edit the text sidecar file, and async plug-ins run through `asyncio.run` per call.
 - **Plug-ins run your code.** `--annotator` and `--segmenter` import and execute what you point them at.
 - **Segments have no provenance**, so segmenter output is not marked as proposed.
+- **Evaluation** covers one conversation at a time and no multi-annotator agreement yet. See [Evaluation](Evaluation).
 - **Not yet available:** TextGrid and WebVTT/SRT converters, a PyPI release.
 
 The design notes and open questions are in

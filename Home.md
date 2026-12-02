@@ -19,6 +19,7 @@ diamlkit is a Python toolkit for annotating (multimodal) conversations with dial
 | Work with ELAN files | `.eaf` import and export | [ELAN](ELAN) |
 | Ask questions of an annotation, or get a table | `query`, `to_records`, `to_csv` | [Querying and Export](Querying-and-Export) |
 | Check an annotation for mistakes | `validate` | [Validation](Validation) |
+| Score an annotation against a gold standard | `evaluate` | [Evaluation](Evaluation) |
 | Look up dimensions and communicative functions | the taxonomy | [Concepts and Taxonomy](Concepts-and-Taxonomy) |
 
 ## Where to start

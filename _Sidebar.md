@@ -18,6 +18,7 @@
 - [ELAN](ELAN)
 - [Querying and Export](Querying-and-Export)
 - [Validation](Validation)
+- [Evaluation](Evaluation)
 
 **More**
 
